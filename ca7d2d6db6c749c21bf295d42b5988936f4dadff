@@ -16,6 +16,24 @@
       "message": "Should already be included in https://review.lineageos.org/c/LineageOS/android_kernel_xiaomi_sm8635/+/518975",
       "revId": "ca7d2d6db6c749c21bf295d42b5988936f4dadff",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4667dc_a44d170f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38083
+      },
+      "writtenOn": "2026-12-15T04:11:07Z",
+      "side": 1,
+      "message": "Yes It is in 518975, abandoning",
+      "parentUuid": "69e311ed_85272b68",
+      "revId": "ca7d2d6db6c749c21bf295d42b5988936f4dadff",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
